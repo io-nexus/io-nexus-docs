@@ -29,7 +29,8 @@
 | 项目 | 介绍 | 链接 |
 | --- | --- | --- |
 | java-openai | 统一的 Java 大模型客户端，用同一套模型调用 OpenAI、Gemini、Claude、OpenRouter 等平台。 | [文档](https://java-openai.io.nexus/) · [GitHub](https://github.com/io-nexus/java-openai) |
-| DeepSeek Code | 开源的 AI 编程助手，包含命令行 dcl 和桌面客户端 dcd，支持多种模型、工具审批、子代理、MCP 和定时任务，并提供 Java SDK。 | [文档](https://deepseek-code.io.nexus/) · [GitHub](https://github.com/litongjava/deepseek-code) |
+| DeepSeek Code | 开源的 AI 编程助手，包含命令行 dcl 和桌面客户端 dcd，支持多种模型、工具审批、子代理、MCP 和定时任务，并提供 Java SDK。 | [文档](https://deepseek-code.io.nexus/) · [GitHub](https://github.com/deepseek-code-dev/deepseek-code) |
+| DeepSeek Code TTS | 本地中英文语音合成，支持通过 dc-server HTTP API 或 Rust 库生成 WAV 音频。文档提供样音、模型缓存说明和性能实测。 | [文档](https://deepseek-code-tts.io.nexus/) · [GitHub](https://github.com/deepseek-code-dev/deepseek-code-tts-docs) |
 | DeepSeek Browser Use | 面向 AI 智能体的有状态浏览器服务，基于 Java 21、tio-boot 和 Playwright。 | [文档](https://deepseek-browser-use.io.nexus/) · [GitHub](https://github.com/litongjava/deepseek-browser-use) |
 | deepseek-ocr.rs | Rust 文档识别工具，支持在本地运行 DeepSeek-OCR 和 PaddleOCR-VL 1.8，提供命令行与 HTTP API。 | [文档](https://deepseek-ocr.io.nexus/) · [GitHub](https://github.com/litongjava/deepseek-ocr.rs) |
 | telegram-bot-plus | 基于 TelegramBots 的 Java 机器人开发套件，提供发送限流、429 重试和按聊天顺序处理更新。 | [文档](https://telegram-bot.io.nexus/) · [GitHub](https://github.com/litongjava/telegram-bot-plus) |

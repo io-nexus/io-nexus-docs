@@ -40,6 +40,10 @@ features:
     details: 开源的 AI 编程助手，包含命令行 dcl 和桌面客户端 dcd，支持多种模型、工具审批、子代理和 MCP。
     link: https://deepseek-code.io.nexus/
     linkText: 阅读文档
+  - title: DeepSeek Code TTS
+    details: 在本机将中英文文本合成为 WAV 语音，提供 HTTP API、Rust 接入示例和可试听的样音。
+    link: https://deepseek-code-tts.io.nexus/
+    linkText: 阅读文档
   - title: DeepSeek Browser Use
     details: 面向 AI 智能体的有状态浏览器服务，可通过 HTTP API 或 dsb 命令行操作网页。
     link: https://deepseek-browser-use.io.nexus/
