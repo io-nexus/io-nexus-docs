@@ -14,7 +14,7 @@ hero:
       link: /projects
     - theme: alt
       text: GitHub
-      link: https://github.com/litongjava
+      link: https://github.com/io-nexus
 features:
   - title: tio-boot
     details: 基于 Java AIO 和 t-io 的高性能 Web 框架。

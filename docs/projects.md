@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | tio-boot | 基于 Java AIO 和 t-io 的高性能 Web 框架。 | [文档](https://tio-boot.com/) · [GitHub](https://github.com/io-nexus/tio-boot) |
 | aio-socket | 异步非阻塞的 Java IO 库，通过内存页池复用缓冲区。代码出自 smart-socket。 | [GitHub](https://github.com/io-nexus/aio-socket) |
-| jfinal-aop | 从 JFinal 独立出来的 AOP 与依赖注入库，也是 tio-boot 的 Bean 容器。 | [文档](https://jfinal-aop.io.nexus/) · [GitHub](https://github.com/litongjava/jfinal-aop) |
+| jfinal-aop | 从 JFinal 独立出来的 AOP 与依赖注入库，也是 tio-boot 的 Bean 容器。 | [文档](https://jfinal-aop.io.nexus/) · [GitHub](https://github.com/io-nexus/jfinal-aop) |
 | java-model | 各项目共用的注解、数据源信息和配置常量。 | [GitHub](https://github.com/io-nexus/java-model) |
 | hotswap-classloader | 基于 JVM 的动态类加载器，用于开发时热加载。 | [GitHub](https://github.com/litongjava/hotswap-classloader) |
 
@@ -21,7 +21,7 @@
 
 | 项目 | 介绍 | 链接 |
 | --- | --- | --- |
-| tio-boot-cloud | 为 tio-boot 提供服务注册与发现、负载均衡、Nacos 配置中心和 API 网关。 | [GitHub](https://github.com/litongjava/tio-boot-cloud) |
+| tio-cloud | 为 tio-boot 提供服务注册与发现、负载均衡、Nacos 配置中心和 API 网关。 | [GitHub](https://github.com/io-nexus/tio-cloud) |
 | tio-boot-admin | 基于 tio-boot 开发的后台管理中间层。 | [文档](https://tio-boot.com/zh/74_tio-boot-admin/01.html) · [GitHub](https://github.com/io-nexus/tio-boot-admin) |
 
 ## AI
