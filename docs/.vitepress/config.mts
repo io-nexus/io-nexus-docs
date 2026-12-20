@@ -76,7 +76,7 @@ export default defineConfig({
       { text: "开源项目", link: "/projects" },
       { text: "Tio Boot 文档", link: "https://tio-boot.com/" },
     ],
-    socialLinks: [{ icon: "github", link: "https://github.com/litongjava" }],
+    socialLinks: [{ icon: "github", link: "https://github.com/io-nexus" }],
     outline: { label: "本页目录" },
     docFooter: { prev: false, next: false },
     footer: { message: "MIT License", copyright: "Copyright © IO Nexus" },

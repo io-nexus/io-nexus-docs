@@ -20,16 +20,20 @@ features:
     details: 基于 Java AIO 和 t-io 的高性能 Web 框架。
     link: https://tio-boot.com/
     linkText: 阅读文档
+  - title: tio-boot 工程工具
+    details: 用生成器创建单体或云服务工程，用 Maven BOM 管理版本，再按需接入数据库、Redis 和对象存储等扩展。
+    link: /projects#工程工具与扩展
+    linkText: 选择组件
   - title: java-db
-    details: 轻量的 Java 数据库操作框架，支持多数据源、读写分离、SQL 模板和 ActiveRecord。
+    details: 支持多数据源、读写分离、SQL 模板、表结构查询和 Redis 延迟队列。
     link: https://java-db.io.nexus/
     linkText: 阅读文档
   - title: api-table
-    details: 基于 java-db 的通用数据表操作工具，自动完成数据表与 JSON 的转换。
+    details: 基于 java-db 定义资源、字段规则和读写回调，按需注册 HTTP 路由。
     link: https://api-table.io.nexus/
     linkText: 阅读文档
   - title: java-openai
-    details: 用统一的请求和响应模型调用 OpenAI、Gemini、Claude 等大模型平台。
+    details: 统一调用多个大模型平台，支持流式生成、用量统计和图片生成。
     link: https://java-openai.io.nexus/
     linkText: 阅读文档
   - title: telegram-bot-plus
