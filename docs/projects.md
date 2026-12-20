@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | tio-boot-generator | 用 Java API 生成 JDK 21 单体或 Nacos 服务工程，可预览模板、写入文件或导出 ZIP。 | [用法与示例](https://github.com/io-nexus/tio-boot-generator#readme) |
 | nexus-bom | 集中管理 `nexus.io` 组件的 Maven 版本，支持应用按需选择模块。 | [导入示例](https://github.com/io-nexus/nexus-bom#readme) |
-| tio-boot-extensions | 按模块接入数据库、Redis、WebSocket 跨实例转发、短信、邮件、模板、OAuth 和对象存储。 | [模块与配置](https://github.com/io-nexus/tio-boot-extensions#readme) |
+| tio-boot-extensions | 按模块接入数据库、Redis、WebSocket 跨实例转发、短信、邮件、模板、OAuth 和对象存储。 | [文档](https://tio-boot.com/zh/74_tio-boot-extensions/) · [GitHub](https://github.com/io-nexus/tio-boot-extensions) |
 
 ## 数据库
 
@@ -31,8 +31,8 @@
 
 | 项目 | 介绍 | 链接 |
 | --- | --- | --- |
-| tio-cloud | 为 tio-boot 提供基于接口的 RPC、Nacos 多服务注册、服务发现、负载均衡和 API 网关。 | [文档](https://tio-boot.com/zh/77_tio-cloud/) · [GitHub](https://github.com/io-nexus/tio-cloud) |
-| tio-boot-admin | 基于 tio-boot 的后台管理中间层，复用数据库、Redis、对象存储、邮件和 OAuth 扩展。 | [文档](https://tio-boot.com/zh/74_tio-boot-admin/01.html) · [GitHub](https://github.com/io-nexus/tio-boot-admin) |
+| tio-cloud | 为 tio-boot 提供基于接口的 RPC、Nacos 多服务注册、服务发现、负载均衡和 API 网关。 | [文档](https://tio-boot.com/zh/78_tio-cloud/) · [GitHub](https://github.com/io-nexus/tio-cloud) |
+| tio-boot-admin | 基于 tio-boot 的后台管理中间层，复用数据库、Redis、对象存储、邮件和 OAuth 扩展。 | [文档](https://tio-boot.com/zh/75_tio-boot-admin/01.html) · [GitHub](https://github.com/io-nexus/tio-boot-admin) |
 
 ## AI
 
