@@ -64,4 +64,8 @@ features:
     details: 轻量、自托管的 CI/CD 平台，项目负责构建与部署、任务负责运维作业，含运行日志、Hook 与中间件管理。
     link: https://deploy.io.nexus/
     linkText: 阅读文档
+  - title: Tio WebVNC
+    details: 在浏览器中操作远程桌面，支持双向文本剪贴板、弱网模式和自适应画质。可连接已有 VNC 服务，也可用 Docker 启动 Linux 桌面。
+    link: https://tio-webnvc.io.nexus/
+    linkText: 阅读文档
 ---
