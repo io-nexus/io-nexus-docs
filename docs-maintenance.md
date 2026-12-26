@@ -1,5 +1,10 @@
 # 文档维护记录
 
+## 2026-12-25
+
+- 在首页和项目目录「AI」中介绍 HAPI。链接到非官方分支手册，并区分原作者仓库、增加 DeepSeek Code 接入的分支与文档仓库。
+- `pnpm docs:build` 通过。已核对首页入口和项目页、Markdown 镜像、`llms-full.txt`、`ai/chunks.jsonl` 中的四个链接。
+
 ## 2026-12-21
 
 - 在首页增加 Tio WebVNC 文档入口，在项目目录「工具」中更新原有的 tio-websockify 条目。文档域名统一为 `tio-webvnc.io.nexus`，文档仓库为 `io-nexus/tio-webvnc-docs`。

@@ -44,6 +44,10 @@ features:
     details: 开源的 AI 编程助手，包含命令行 dcl 和桌面客户端 dcd，支持多种模型、工具审批、子代理和 MCP。
     link: https://deepseek-code.io.nexus/
     linkText: 阅读文档
+  - title: HAPI
+    details: 在手机上查看电脑中的编程会话、发送消息和审批工具操作。非官方分支手册介绍 DeepSeek Code 接入、手机配对与自建入口。
+    link: https://hapi.io.nexus/
+    linkText: 阅读分支手册
   - title: DeepSeek Code TTS
     details: 在本机将中英文文本合成为 WAV 语音，提供 HTTP API、Rust 接入示例和可试听的样音。
     link: https://deepseek-code-tts.io.nexus/

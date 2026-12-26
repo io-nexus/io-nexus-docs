@@ -40,6 +40,7 @@
 | --- | --- | --- |
 | java-openai | 统一调用 OpenAI、Gemini、Claude 等平台，提供流式回调、用量选项与图片生成接口。 | [文档](https://java-openai.io.nexus/) · [GitHub](https://github.com/io-nexus/java-openai) |
 | DeepSeek Code | 开源的 AI 编程助手，包含命令行 dcl 和桌面客户端 dcd，支持多种模型、工具审批、子代理、MCP 和定时任务，并提供 Java SDK。 | [文档](https://deepseek-code.io.nexus/) · [GitHub](https://github.com/deepseek-code-dev/deepseek-code) |
+| HAPI | 在手机上接续电脑中的编程会话。上游采用 AGPL-3.0，分支增加 DeepSeek Code 接入。非官方手册区分公开功能与本地测试选项。 | [原作者仓库](https://github.com/tiann/hapi) · [非官方手册](https://hapi.io.nexus/) · [DeepSeek Code 分支](https://github.com/litongjava/hapi) · [文档仓库](https://github.com/deepseek-code-dev/hapi-docs) |
 | DeepSeek Code TTS | 本地中英文语音合成，支持通过 dc-server HTTP API 或 Rust 库生成 WAV 音频。文档提供样音、模型缓存说明和性能实测。 | [文档](https://deepseek-code-tts.io.nexus/) · [GitHub](https://github.com/deepseek-code-dev/deepseek-code-tts-docs) |
 | DeepSeek Browser Use | 面向 AI 智能体的有状态浏览器服务，基于 Java 21、tio-boot 和 Playwright。 | [文档](https://deepseek-browser-use.io.nexus/) · [GitHub](https://github.com/litongjava/deepseek-browser-use) |
 | deepseek-ocr.rs | Rust 文档识别工具，支持在本地运行 DeepSeek-OCR 和 PaddleOCR-VL 1.8，提供命令行与 HTTP API。 | [文档](https://deepseek-ocr.io.nexus/) · [GitHub](https://github.com/litongjava/deepseek-ocr.rs) |
