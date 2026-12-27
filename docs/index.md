@@ -72,6 +72,10 @@ features:
     details: 在 Windows、macOS 和 Linux 之间加密传输文件。用双栏桌面端或命令行收发目录，支持设备配对、断点续传和自动选路。
     link: https://byteferry.io.nexus/
     linkText: 阅读使用手册
+  - title: hysteria-rs
+    details: Hysteria 2 的 Rust 实现。用命令行配对设备、转发 TCP 端口，或在 Rust 应用中接入 UDP 直连和 Realms 打洞。
+    link: https://hysteria-rs.io.nexus/
+    linkText: 阅读使用手册
   - title: Tio WebVNC
     details: 在浏览器中操作远程桌面，支持双向文本剪贴板、弱网模式和自适应画质。可连接已有 VNC 服务，也可用 Docker 启动 Linux 桌面。
     link: https://tio-webvnc.io.nexus/
