@@ -1,7 +1,7 @@
 {
   "name": "io-nexus-docs",
   "version": "1.0.0",
-  "description": "io-nexus 的开源项目导航",
+  "description": "io.nexus 开发工具与项目文档导航",
   "license": "MIT",
   "type": "module",
   "packageManager": "pnpm@10.34.9",

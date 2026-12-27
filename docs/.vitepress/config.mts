@@ -5,7 +5,7 @@ import { generateLlms, pathOfSource } from "./llms.js";
 
 const siteUrl = "https://io.nexus";
 const siteName = "io.nexus";
-const siteDescription = "io-nexus 的开源项目：Java 高性能 Web 框架、数据库工具、大模型客户端与 AI 浏览器服务";
+const siteDescription = "io.nexus 开发工具与项目文档：Java Web 框架、数据库组件、AI 编程助手、浏览器自动化、Rust 网络与文件传输工具的使用指南和接入示例。";
 const srcRoot = resolve(import.meta.dirname, "..");
 const excerptOf = (source: string) => {
   try {
@@ -25,8 +25,8 @@ export default defineConfig({
   cleanUrls: true,
   lastUpdated: false,
   head: [
-    ["link", { rel: "icon", href: "/logo.png" }],
-    ["meta", { name: "keywords", content: "io.nexus,io-nexus,开源项目,tio-boot,java-db,java-openai,Java Web 框架,AI 工具" }],
+    ["link", { rel: "icon", type: "image/svg+xml", href: "/logo.svg" }],
+    ["meta", { name: "keywords", content: "io.nexus,io-nexus,项目文档,tio-boot,java-db,java-openai,DeepSeek Code,ByteFerry,hysteria-rs,Java Web 框架,AI 工具,Rust 网络" }],
     ["meta", { name: "robots", content: "index,follow,max-image-preview:large,max-snippet:-1" }],
     ["meta", { property: "og:site_name", content: siteName }],
     ["meta", { name: "twitter:card", content: "summary" }],
@@ -71,9 +71,9 @@ export default defineConfig({
     await generateLlms({ srcDir: siteConfig.srcDir, outDir: siteConfig.outDir, sources, hostname: siteUrl, siteName, siteDescription });
   },
   themeConfig: {
-    logo: "/logo.png",
+    logo: "/logo.svg",
     nav: [
-      { text: "开源项目", link: "/projects" },
+      { text: "项目目录", link: "/projects" },
       { text: "Tio Boot 文档", link: "https://tio-boot.com/" },
     ],
     socialLinks: [{ icon: "github", link: "https://github.com/io-nexus" }],

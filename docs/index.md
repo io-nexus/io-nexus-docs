@@ -3,11 +3,11 @@ layout: home
 title: io.nexus
 hero:
   name: io.nexus
-  text: io-nexus 的开源项目
-  tagline: 基于 Java AIO 的 Web 框架，以及围绕它的数据库、微服务和 AI 工具
+  text: 开发工具与项目文档
+  tagline: 查找 Java Web 框架、数据库组件、AI 编程助手和 Rust 网络工具的使用指南与接入示例。
   image:
-    src: /logo.png
-    alt: io.nexus
+    src: /logo.svg
+    alt: io.nexus 标志
   actions:
     - theme: brand
       text: 查看全部项目

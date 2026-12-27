@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>io.nexus</title>
+  <g transform="translate(22 0) skewX(-8)">
+    <path d="M41 111v44c0 28 17 44 45 44h74" fill="none" stroke="#2d51c6" stroke-width="38" stroke-linecap="round"/>
+    <circle cx="160" cy="132" r="67" fill="none" stroke="#2d51c6" stroke-width="38"/>
+    <path d="M93 132a67 67 0 0 1 67-67" fill="none" stroke="#4285ef" stroke-width="38" stroke-linecap="round"/>
+    <circle cx="41" cy="46" r="22" fill="#00aba6"/>
+  </g>
+</svg>

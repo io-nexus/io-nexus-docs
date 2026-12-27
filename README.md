@@ -1,6 +1,6 @@
 # io-nexus-docs
 
-[io.nexus](https://io.nexus/) 的站点源码，介绍 io-nexus 的开源项目并提供项目和文档链接。
+[io.nexus](https://io.nexus/) 的站点源码，提供开发工具、项目文档和公开源码入口，涵盖 Java Web、数据库、AI 编程与 Rust 网络工具。
 
 ## 本地开发
 
